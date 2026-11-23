@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prática DOM</title>
+    <script defer src="./index.js"></script>
+
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            margin-bottom: 20px;
+        }
+
+        #images {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        #main {
+            width: 450px;
+            height: 300px;
+            object-fit: contain;
+        }
+
+        #low {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+        }
+
+        #low img {
+            width: 150px;
+            height: 120px;
+            object-fit: contain;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    
+    <header> 
+        <div>
+            <h3>Prática Com o DOM - Exercício</h3>
+            <p>Clique Na Imagem Para Ampliá-la</p>
+        </div>
+    </header>
+
+    <div id="images">
+
+        <img id="main" src="./images/play5.webp" alt=""/>
+
+        <div id="low">
+            <img id="low1" src="./images/play5.webp" alt=""/>
+            <img id="low2" src="./images/play4.webp" alt=""/>
+            <img id="low3" src="./images/nintendo.webp" alt=""/>
+            <img id="low4" src="./images/rtx.webp" alt=""/>
+            <img id="low5" src="./images/master_system.webp" alt=""/>
+        </div>
+
+    </div>
+    
+</body>
+</html>

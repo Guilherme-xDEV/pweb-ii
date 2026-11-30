@@ -1,0 +1,27 @@
+Conceito de função pura
+Tópicos Avançados Parial Application, Currying, Lazy Evaluation e Composição
+
+Uma função pura sempre retorna o mesmo valor ao ser chamada sobre um parâmetro específico.
+Lembrando que uma função é considerada cidadão de primeira classe, é possível atribuir uma função 
+à uma variável, usar função como parâmetro de outra, e como retorno.
+Essas caracterísitcas permitem o suporte à programação funcional.
+
+Função de Ordem Superior (HOF)
+Esta recebe uma função para ser executada internamente. Também é possível criar e retornar
+novas funções dinamicamente, o que pode criar currying e closures.
+
+Exemplo dado: A função SetTimeOut(() => {} , milliseconds). Esta permite passar uma função como 
+argumento, logo SetTimeOut é HOF e a função interna é a função de primeira classe.
+
+exemplos
+function executar(fn, valor) {
+    return fn(valor);
+}
+
+// Composição de função
+function criarsaudador(saudacao) {
+    return function (nome) {
+        return `${saudacao}, ${nome}!`;
+    }
+}
+
